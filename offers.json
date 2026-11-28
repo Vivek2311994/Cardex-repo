@@ -1,0 +1,21 @@
+{
+  "updated": "2026-11-28",
+  "offers": [
+    {
+      "id": "sbi-online-1",
+      "cardId": "sbi_cashback",
+      "title": "Use SBI Cashback for online shopping this month",
+      "detail": "Sample entry - replace with a real current offer. Keep total online spend within your cashback cap per statement cycle.",
+      "tag": "Cashback",
+      "expiry": ""
+    },
+    {
+      "id": "amazon-1",
+      "cardId": "icici_amazon",
+      "title": "Sample: bank offer on Amazon sale",
+      "detail": "Sample entry - edit or delete. Use expiry as YYYY-MM-DD and the offer disappears from the app automatically after that date.",
+      "tag": "Shopping",
+      "expiry": "2026-12-31"
+    }
+  ]
+}
