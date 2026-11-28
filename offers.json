@@ -17,5 +17,89 @@
       "tag": "Shopping",
       "expiry": "2026-12-31"
     }
+  ],
+  "bankOffers": [
+    {
+      "id": "sample-b1", "app": "amazon", "cardId": "icici_rubyx_mc",
+      "pct": 10, "cap": 1500, "flat": 0, "minOrder": 5000,
+      "note": "SAMPLE: 10% instant discount up to 1,500 on orders of 5,000+",
+      "expiry": "2026-12-31"
+    },
+    {
+      "id": "sample-b2", "app": "flipkart", "cardId": "hdfc_times",
+      "pct": 10, "cap": 1500, "flat": 0, "minOrder": 5000,
+      "note": "SAMPLE: 10% instant discount up to 1,500 on orders of 5,000+",
+      "expiry": "2026-12-31"
+    },
+    {
+      "id": "sample-b3", "app": "myntra", "cardId": "icici_rubyx_amex",
+      "pct": 10, "cap": 750, "flat": 0, "minOrder": 3000,
+      "note": "SAMPLE: 10% off up to 750 on orders of 3,000+",
+      "expiry": "2026-12-31"
+    },
+    {
+      "id": "sample-b4", "app": "nykaa", "cardId": "axis_platinum_dc",
+      "pct": 0, "cap": 0, "flat": 150, "minOrder": 1500,
+      "note": "SAMPLE: flat 150 off on orders of 1,500+",
+      "expiry": "2026-12-31"
+    },
+    {
+      "id": "sample-b5", "app": "meesho", "cardId": "hdfc_platinum_dc",
+      "pct": 5, "cap": 200, "flat": 0, "minOrder": 1000,
+      "note": "SAMPLE: 5% off up to 200 on orders of 1,000+",
+      "expiry": "2026-12-31"
+    }
+  ],
+  "deals": [
+    {
+      "id": "sample-d1", "app": "amazon",
+      "product": "SAMPLE - Wireless earbuds",
+      "detail": "Sample entry - replace with a real deal. Price is what you pay before any card benefit.",
+      "price": 2999, "mrp": 4999, "expiry": "2026-12-31",
+      "link": "https://www.amazon.in",
+      "cardOffers": []
+    },
+    {
+      "id": "sample-d2", "app": "amazon",
+      "product": "SAMPLE - 55-inch smart TV",
+      "detail": "Sample entry. The bank offers above apply to this price automatically.",
+      "price": 42999, "mrp": 69999, "expiry": "2026-12-31",
+      "link": "https://www.amazon.in",
+      "cardOffers": []
+    },
+    {
+      "id": "sample-d3", "app": "flipkart",
+      "product": "SAMPLE - Smartphone 8GB/128GB",
+      "detail": "Sample entry. Add 'cardOffers' for offers that apply only to this product.",
+      "price": 24999, "mrp": 32999, "expiry": "2026-12-31",
+      "link": "https://www.flipkart.com",
+      "cardOffers": [
+        { "cardId": "icici_rubyx_mc", "pct": 0, "flat": 2000, "cap": 0, "minOrder": 20000, "note": "SAMPLE: flat 2,000 off on this phone" }
+      ]
+    },
+    {
+      "id": "sample-d4", "app": "myntra",
+      "product": "SAMPLE - Running shoes",
+      "detail": "Sample entry.",
+      "price": 3499, "mrp": 6999, "expiry": "2026-12-31",
+      "link": "https://www.myntra.com",
+      "cardOffers": []
+    },
+    {
+      "id": "sample-d5", "app": "nykaa",
+      "product": "SAMPLE - Skincare combo",
+      "detail": "Sample entry.",
+      "price": 1899, "mrp": 2799, "expiry": "2026-12-31",
+      "link": "https://www.nykaa.com",
+      "cardOffers": []
+    },
+    {
+      "id": "sample-d6", "app": "meesho",
+      "product": "SAMPLE - Kurta set",
+      "detail": "Sample entry.",
+      "price": 899, "mrp": 1799, "expiry": "2026-12-31",
+      "link": "https://www.meesho.com",
+      "cardOffers": []
+    }
   ]
 }
