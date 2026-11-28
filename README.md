@@ -19,7 +19,9 @@ and files bigger than 256 KB.
 | field | meaning |
 |---|---|
 | `cardId` | one of: `icici_amazon`, `icici_rubyx_mc`, `icici_rubyx_amex`, `sbi_cashback`, `hdfc_times`, `icici_titanium_dc`, `axis_platinum_dc`, `hdfc_platinum_dc` |
-| `app` | (`bankOffers` only) `amazon`, `flipkart`, `meesho`, `nykaa`, `myntra` |
+| `app` | (`bankOffers` only) `amazon`, `flipkart`, `meesho`, `nykaa`, `myntra`, `ajio`, `tatacliq`, `croma`, `reliancedigital`, `bigbasket`, `blinkit`, `zepto`, `swiggy`, `makemytrip`, `bookmyshow`, `zomato`, `lenskart`, `firstcry`, `tata1mg`, `pharmeasy`, `decathlon`, `goibibo`, `cleartrip`, `easemytrip`, `ixigo`, `pepperfry`, `purplle` |
+| `product` | what the offer is for, e.g. `Electronics` or `All products` (shown in the All offers list) |
+| `link` | the offer's page. Kept only if `https://` on that app's own domain |
 | `pct` | percent off, e.g. `10` |
 | `cap` | maximum saving from `pct` (0 = no cap) |
 | `flat` | flat amount off, added on top of the percent part |
@@ -29,12 +31,22 @@ and files bigger than 256 KB.
 
 Saving = `min(price x pct / 100, cap) + flat`, only when `price >= minOrder`.
 
+## The `{product}` filler
+
+Type `{product}` anywhere inside a `note` or a deal's `detail`. The app replaces it with the best offer's
+product name, shown as an underlined hyperlink that opens that offer's `link` (or the shopping app's home page if
+there is no link). Example: `"note": "10% off up to 1,500 on {product}, orders of 5,000+"` with
+`"product": "Electronics"` shows "10% off up to 1,500 on <u>Electronics</u>, orders of 5,000+".
+The product name at the top of every deal and offer card is a hyperlink in the same way, so the separate
+link line is gone. Keep the `product` and `link` fields filled in - the filler reads them.
+
 ## Deal fields
 
 `id, app, product, detail, price (what you pay), mrp (optional list price), expiry, link, cardOffers`
 
 `link` is kept only if it is `https://` and on that shopping app's own domain
-(amazon.in, flipkart.com, meesho.com, nykaa.com, myntra.com). Anything else is dropped.
+(amazon.in, flipkart.com, meesho.com, nykaa.com, myntra.com, ajio.com, tatacliq.com, croma.com, reliancedigital.in, bigbasket.com, blinkit.com, zeptonow.com, swiggy.com, makemytrip.com, bookmyshow.com, zomato.com, lenskart.com, firstcry.com, 1mg.com, pharmeasy.in, decathlon.in, goibibo.com, cleartrip.com, easemytrip.com, ixigo.com, pepperfry.com, purplle.com). Anything else is dropped.
+The sample links go only to each app's home page; paste the real product/offer page URL for a real entry.
 
 ## How the best card is chosen
 
