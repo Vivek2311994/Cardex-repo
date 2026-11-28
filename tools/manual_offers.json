@@ -403,5 +403,11 @@
       "link": "https://pharmeasy.in/search/all?name=Monthly+medicines+order",
       "cardOffers": []
     }
-  ]
+  ],
+  "scout": {
+    "watch": [],
+    "expand": [],
+    "block": [],
+    "alias": {}
+  }
 }
