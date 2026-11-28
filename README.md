@@ -35,7 +35,7 @@ Saving = `min(price x pct / 100, cap) + flat`, only when `price >= minOrder`.
 
 Type `{product}` anywhere inside a `note` or a deal's `detail`. The app replaces it with the best offer's
 product name, shown as an underlined hyperlink that opens that offer's `link` (or the shopping app's home page if
-there is no link). Example: `"note": "10% off up to 1,500 on {product}, orders of 5,000+"` with
+there is no link it searches that exact product name on the shopping app, and only as a last resort opens the home page). **Paste the full product page URL (e.g. amazon.in/dp/B0XXXXXXX) into `link` so the exact product opens.** Example: `"note": "10% off up to 1,500 on {product}, orders of 5,000+"` with
 `"product": "Electronics"` shows "10% off up to 1,500 on <u>Electronics</u>, orders of 5,000+".
 The product name at the top of every deal and offer card is a hyperlink in the same way, so the separate
 link line is gone. Keep the `product` and `link` fields filled in - the filler reads them.

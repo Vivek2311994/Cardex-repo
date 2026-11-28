@@ -10,9 +10,9 @@
       "expiry": ""
     },
     {
-      "id": "Sample: bank offer on Amazon sale",
+      "id": "bank offer on Amazon sale",
       "cardId": "icici_amazon",
-      "title": "Sample: bank offer on Amazon sale",
+      "title": "bank offer on Amazon sale",
       "detail": "Sample entry - edit or delete. Use expiry as YYYY-MM-DD and the offer disappears from the app automatically after that date.",
       "tag": "Shopping",
       "expiry": "2026-12-31"
@@ -27,7 +27,7 @@
       "cap": 1500,
       "flat": 0,
       "minOrder": 5000,
-      "note": "SAMPLE: 10% instant discount up to 1,500 on {product}, orders of 5,000+",
+      "note": "10% instant discount up to 1,500 on {product}, orders of 5,000+",
       "expiry": "2026-12-31",
       "product": "All products",
       "link": "https://www.amazon.in"
@@ -40,7 +40,7 @@
       "cap": 1500,
       "flat": 0,
       "minOrder": 5000,
-      "note": "SAMPLE: 10% instant discount up to 1,500 on {product}, orders of 5,000+",
+      "note": "10% instant discount up to 1,500 on {product}, orders of 5,000+",
       "expiry": "2026-12-31",
       "product": "All products",
       "link": "https://www.flipkart.com"
@@ -53,7 +53,7 @@
       "cap": 750,
       "flat": 0,
       "minOrder": 3000,
-      "note": "SAMPLE: 10% off up to 750 on {product}, orders of 3,000+",
+      "note": "10% off up to 750 on {product}, orders of 3,000+",
       "expiry": "2026-12-31",
       "product": "All products",
       "link": "https://www.myntra.com"
@@ -66,7 +66,7 @@
       "cap": 0,
       "flat": 150,
       "minOrder": 1500,
-      "note": "SAMPLE: flat 150 off on {product}, orders of 1,500+",
+      "note": "flat 150 off on {product}, orders of 1,500+",
       "expiry": "2026-12-31",
       "product": "All products",
       "link": "https://www.nykaa.com"
@@ -79,7 +79,7 @@
       "cap": 200,
       "flat": 0,
       "minOrder": 1000,
-      "note": "SAMPLE: 5% off up to 200 on {product}, orders of 1,000+",
+      "note": "5% off up to 200 on {product}, orders of 1,000+",
       "expiry": "2026-12-31",
       "product": "All products",
       "link": "https://www.meesho.com"
@@ -93,7 +93,7 @@
       "cap": 500,
       "flat": 0,
       "minOrder": 2500,
-      "note": "SAMPLE: 10% off up to 500 on {product}, orders of 2,500+",
+      "note": "10% off up to 500 on {product}, orders of 2,500+",
       "link": "https://www.ajio.com",
       "expiry": "2026-12-31"
     },
@@ -106,7 +106,7 @@
       "cap": 3000,
       "flat": 0,
       "minOrder": 15000,
-      "note": "SAMPLE: 7% instant discount up to 3,000 on {product}",
+      "note": "7% instant discount up to 3,000 on {product}",
       "link": "https://www.croma.com",
       "expiry": "2026-12-31"
     },
@@ -119,7 +119,7 @@
       "cap": 0,
       "flat": 1500,
       "minOrder": 20000,
-      "note": "SAMPLE: flat 1,500 off on {product}, orders of 20,000+",
+      "note": "flat 1,500 off on {product}, orders of 20,000+",
       "link": "https://www.reliancedigital.in",
       "expiry": "2026-12-31"
     },
@@ -132,7 +132,7 @@
       "cap": 0,
       "flat": 100,
       "minOrder": 1500,
-      "note": "SAMPLE: flat 100 off on {product}, first order of 1,500+",
+      "note": "flat 100 off on {product}, first order of 1,500+",
       "link": "https://www.bigbasket.com",
       "expiry": "2026-12-31"
     },
@@ -145,7 +145,7 @@
       "cap": 1500,
       "flat": 0,
       "minOrder": 6000,
-      "note": "SAMPLE: 8% off up to 1,500 on {product}",
+      "note": "8% off up to 1,500 on {product}",
       "link": "https://www.makemytrip.com",
       "expiry": "2026-12-31"
     },
@@ -158,7 +158,7 @@
       "cap": 0,
       "flat": 75,
       "minOrder": 399,
-      "note": "SAMPLE: flat 75 off on {product}, orders of 399+",
+      "note": "flat 75 off on {product}, orders of 399+",
       "link": "https://www.swiggy.com",
       "expiry": "2026-12-31"
     },
@@ -171,7 +171,7 @@
       "cap": 0,
       "flat": 150,
       "minOrder": 500,
-      "note": "SAMPLE: flat 150 off on {product} (2 tickets)",
+      "note": "flat 150 off on {product} (2 tickets)",
       "link": "https://in.bookmyshow.com",
       "expiry": "2026-12-31"
     },
@@ -184,7 +184,7 @@
       "cap": 150,
       "flat": 0,
       "minOrder": 399,
-      "note": "SAMPLE: 15% off up to 150 on {product}, orders of 399+",
+      "note": "15% off up to 150 on {product}, orders of 399+",
       "link": "https://www.zomato.com",
       "expiry": "2026-12-31"
     },
@@ -197,7 +197,7 @@
       "cap": 0,
       "flat": 1000,
       "minOrder": 8000,
-      "note": "SAMPLE: flat 1,000 off on {product}, orders of 8,000+",
+      "note": "flat 1,000 off on {product}, orders of 8,000+",
       "link": "https://www.goibibo.com",
       "expiry": "2026-12-31"
     },
@@ -210,43 +210,43 @@
       "cap": 500,
       "flat": 0,
       "minOrder": 2000,
-      "note": "SAMPLE: 10% off up to 500 on {product}, orders of 2,000+",
+      "note": "10% off up to 500 on {product}, orders of 2,000+",
       "link": "https://www.lenskart.com",
       "expiry": "2026-12-31"
     }
   ],
   "deals": [
     {
-      "id": "SAMPLE - Wireless earbuds",
+      "id": "Wireless earbuds",
       "app": "amazon",
-      "product": "SAMPLE - Wireless earbuds",
+      "product": "Wireless earbuds",
       "detail": "Sample entry - replace with a real deal. Price is what you pay before any card benefit. {product}",
       "price": 2999,
       "mrp": 4999,
       "expiry": "2026-12-31",
-      "link": "https://www.amazon.in",
+      "link": "https://www.amazon.in/s?k=Wireless+earbuds",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - 55-inch smart TV",
+      "id": "55-inch smart TV",
       "app": "amazon",
-      "product": "SAMPLE - 55-inch smart TV",
+      "product": "55-inch smart TV",
       "detail": "Sample entry. The bank offers above apply to this price automatically. {product}",
       "price": 42999,
       "mrp": 69999,
       "expiry": "2026-12-31",
-      "link": "https://www.amazon.in",
+      "link": "https://www.amazon.in/s?k=55-inch+smart+TV",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Smartphone 8GB/128GB",
+      "id": "Smartphone 8GB/128GB",
       "app": "flipkart",
-      "product": "SAMPLE - Smartphone 8GB/128GB",
+      "product": "Smartphone 8GB/128GB",
       "detail": "Sample entry. Add 'cardOffers' for offers that apply only to this product. {product}",
       "price": 24999,
       "mrp": 32999,
       "expiry": "2026-12-31",
-      "link": "https://www.flipkart.com",
+      "link": "https://www.flipkart.com/search?q=Smartphone+8GB%2F128GB",
       "cardOffers": [
         {
           "cardId": "icici_rubyx_mc",
@@ -254,16 +254,16 @@
           "flat": 2000,
           "cap": 0,
           "minOrder": 20000,
-          "note": "SAMPLE: flat 2,000 off on {product}",
-          "link": "https://www.flipkart.com",
-          "product": "SAMPLE - Smartphone 8GB/128GB"
+          "note": "flat 2,000 off on {product}",
+          "link": "https://www.flipkart.com/search?q=Smartphone+8GB%2F128GB",
+          "product": "Smartphone 8GB/128GB"
         }
       ]
     },
     {
-      "id": "SAMPLE - Running shoes",
+      "id": "Running shoes",
       "app": "myntra",
-      "product": "SAMPLE - Running shoes",
+      "product": "Running shoes",
       "detail": "Sample entry. {product}",
       "price": 3499,
       "mrp": 6999,
@@ -272,75 +272,75 @@
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Skincare combo",
+      "id": "Skincare combo",
       "app": "nykaa",
-      "product": "SAMPLE - Skincare combo",
+      "product": "Skincare combo",
       "detail": "Sample entry. {product}",
       "price": 1899,
       "mrp": 2799,
       "expiry": "2026-12-31",
-      "link": "https://www.nykaa.com",
+      "link": "https://www.nykaa.com/search/result/?q=Skincare+combo",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Kurta set",
+      "id": "Kurta set",
       "app": "meesho",
-      "product": "SAMPLE - Kurta set",
+      "product": "Kurta set",
       "detail": "Sample entry. {product}",
       "price": 899,
       "mrp": 1799,
       "expiry": "2026-12-31",
-      "link": "https://www.meesho.com",
+      "link": "https://www.meesho.com/search?q=Kurta+set",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Denim jacket",
+      "id": "Denim jacket",
       "app": "ajio",
-      "product": "SAMPLE - Denim jacket",
+      "product": "Denim jacket",
       "detail": "Sample entry. {product}",
       "price": 2199,
       "mrp": 4399,
       "expiry": "2026-12-31",
-      "link": "https://www.ajio.com",
+      "link": "https://www.ajio.com/search/?text=Denim+jacket",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Air fryer 4.5L",
+      "id": "Air fryer 4.5L",
       "app": "croma",
-      "product": "SAMPLE - Air fryer 4.5L",
+      "product": "Air fryer 4.5L",
       "detail": "Sample entry. {product}",
       "price": 5999,
       "mrp": 9999,
       "expiry": "2026-12-31",
-      "link": "https://www.croma.com",
+      "link": "https://www.croma.com/searchB?q=Air+fryer+4.5L",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Laptop 16GB/512GB",
+      "id": "Laptop 16GB/512GB",
       "app": "reliancedigital",
-      "product": "SAMPLE - Laptop 16GB/512GB",
+      "product": "Laptop 16GB/512GB",
       "detail": "Sample entry. {product}",
       "price": 52990,
       "mrp": 69990,
       "expiry": "2026-12-31",
-      "link": "https://www.reliancedigital.in",
+      "link": "https://www.reliancedigital.in/search?q=Laptop+16GB%2F512GB",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Monthly grocery basket",
+      "id": "Monthly grocery basket",
       "app": "bigbasket",
-      "product": "SAMPLE - Monthly grocery basket",
+      "product": "Monthly grocery basket",
       "detail": "Sample entry. {product}",
       "price": 2400,
       "mrp": 0,
       "expiry": "2026-12-31",
-      "link": "https://www.bigbasket.com",
+      "link": "https://www.bigbasket.com/ps/?q=Monthly+grocery+basket",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Delhi-Mumbai return flight",
+      "id": "Delhi-Mumbai return flight",
       "app": "makemytrip",
-      "product": "SAMPLE - Delhi-Mumbai return flight",
+      "product": "Delhi-Mumbai return flight",
       "detail": "Sample entry. {product}",
       "price": 9200,
       "mrp": 0,
@@ -349,20 +349,20 @@
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Wrist watch",
+      "id": "Wrist watch",
       "app": "tatacliq",
-      "product": "SAMPLE - Wrist watch",
+      "product": "Wrist watch",
       "detail": "Sample entry. {product}",
       "price": 6490,
       "mrp": 12995,
       "expiry": "2026-12-31",
-      "link": "https://www.tatacliq.com",
+      "link": "https://www.tatacliq.com/search/?searchCategory=all&text=Wrist+watch",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Dinner for two",
+      "id": "Dinner for two",
       "app": "zomato",
-      "product": "SAMPLE - Dinner for two",
+      "product": "Dinner for two",
       "detail": "Sample entry. {product}",
       "price": 950,
       "mrp": 0,
@@ -371,9 +371,9 @@
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Blue-light glasses",
+      "id": "Blue-light glasses",
       "app": "lenskart",
-      "product": "SAMPLE - Blue-light glasses",
+      "product": "Blue-light glasses",
       "detail": "Sample entry. {product}",
       "price": 2499,
       "mrp": 3999,
@@ -382,25 +382,25 @@
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Yoga mat + dumbbells",
+      "id": "Yoga mat + dumbbells",
       "app": "decathlon",
-      "product": "SAMPLE - Yoga mat + dumbbells",
+      "product": "Yoga mat + dumbbells",
       "detail": "Sample entry. {product}",
       "price": 1999,
       "mrp": 3299,
       "expiry": "2026-12-31",
-      "link": "https://www.decathlon.in",
+      "link": "https://www.decathlon.in/search?Ntt=Yoga+mat+%2B+dumbbells",
       "cardOffers": []
     },
     {
-      "id": "SAMPLE - Monthly medicines order",
+      "id": "Monthly medicines order",
       "app": "pharmeasy",
-      "product": "SAMPLE - Monthly medicines order",
+      "product": "Monthly medicines order",
       "detail": "Sample entry. {product}",
       "price": 1800,
       "mrp": 0,
       "expiry": "2026-12-31",
-      "link": "https://pharmeasy.in",
+      "link": "https://pharmeasy.in/search/all?name=Monthly+medicines+order",
       "cardOffers": []
     }
   ]
